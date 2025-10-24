@@ -85,4 +85,3 @@ else:
 
 st.divider()
 st.caption("Dynamic charts use CSV; static chart uses JSON. Session State carries new rows from Survey.")
-
