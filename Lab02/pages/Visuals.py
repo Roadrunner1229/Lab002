@@ -51,7 +51,7 @@ else:
 st.write("Two **dynamic** charts from CSV and one **static** chart from JSON.")
 
 # ---- 1) Dynamic: Total Hours by Course ----
-st.subheader("1) Total Hours by Course (Dynamic, CSV)")
+st.subheader("1) Total Hours by Course (Dynamic, CSV)") # New Function
 if df_f.empty:
     st.warning("No data yet. Add entries on the Survey page.")
 else:
@@ -60,7 +60,7 @@ else:
     st.plotly_chart(fig1, use_container_width=True)
 
 # ---- 2) Dynamic: Average Mood Over Time ----
-st.subheader("2) Average Mood Over Time (Dynamic, CSV)")
+st.subheader("2) Average Mood Over Time (Dynamic, CSV)") # New Function
 if df_f.empty:
     st.warning("No data yet. Add entries on the Survey page.")
 else:
@@ -69,7 +69,7 @@ else:
     st.plotly_chart(fig2, use_container_width=True)
 
 # ---- 3) Static: Weekly Focus from JSON ----
-st.subheader("3) Weekly Focus Split (Static, JSON)")
+st.subheader("3) Weekly Focus Split (Static, JSON)") # New Function
 if DATA_JSON.exists():
     with open(DATA_JSON, "r", encoding="utf-8") as f:
         jdata = json.load(f)
@@ -85,3 +85,4 @@ else:
 
 st.divider()
 st.caption("Dynamic charts use CSV; static chart uses JSON. Session State carries new rows from Survey.")
+
